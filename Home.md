@@ -58,7 +58,7 @@ Go through each part of the code and **run** it till the end without any error. 
 
 > You may face an error in _importing tensorflow as tf_ which will be solved if you create an environment for installing the tensorflow, by the commands in the Anaconda3 prompt:
 
-`conda —-name newenv`
+`conda create —-name newenv`
 
 `conda activate newenv`
 
