@@ -11,7 +11,7 @@ To start training your model with tensorflow, some configurations must be config
 
 First, Downloads:
 
-1. Anaconda3 prompt (link)
+1. Anaconda3 prompt https://www.anaconda.com/products/individual#windows
 2. Models-Master
 3. Protons
 4. Resporites files
