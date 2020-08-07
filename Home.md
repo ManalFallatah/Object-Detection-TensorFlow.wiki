@@ -13,7 +13,7 @@ To start training your model with tensorflow, some configurations must be config
 
 1. [Anaconda](https://www.anaconda.com/products/individual#windows)
 1. [TensorFlow models](https://github.com/tensorflow/models )
-1. Resporites files
+1. Repository files
 
 Then, from the search bar type “_Anaconda_”, the Anaconda Prompt will pop -open it.
 
